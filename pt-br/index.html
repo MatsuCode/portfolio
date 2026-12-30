@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Ramon | Software, IA e Sistemas Interativos</title>
+    <meta name="description" content="Portfólio de Bruno Ramon (MATSUCODE), engenheiro de software brasileiro com foco em IA, automação, pesquisa com EEG e desenvolvimento de jogos.">
+    <meta name="theme-color" content="#0E1116">
+    <link rel="canonical" href="https://matsucode.dev/pt-br/">
+    <link rel="alternate" hreflang="en" href="https://matsucode.dev/">
+    <link rel="alternate" hreflang="pt-BR" href="https://matsucode.dev/pt-br/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bruno Ramon | Software, IA e Sistemas Interativos">
+    <meta property="og:description" content="Engenharia de IA, ferramentas de automação, pesquisa com EEG e desenvolvimento de jogos por Bruno Ramon (MATSUCODE).">
+    <meta property="og:url" content="https://matsucode.dev/pt-br/">
+    <meta property="og:image" content="https://matsucode.dev/img/photo.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bruno Ramon | MATSUCODE">
+    <meta name="twitter:description" content="Engenharia de IA, ferramentas de automação, pesquisa com EEG e desenvolvimento de jogos independentes.">
+
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1116'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='%23252D3A' stroke-width='2'/%3E%3Cpath d='M18 44V20h6l8 12 8-12h6v24h-6V30l-8 11-8-11v14h-6z' fill='%23FF6B4A'/%3E%3C/svg%3E">
+
+    <!-- Typography: Newsreader (editorial serif) + Inter (body) + JetBrains Mono (meta) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+    <!-- ======================== HEADER ======================== -->
+    <header class="topbar" id="topbar">
+        <div class="topbar-inner">
+            <a href="#top" class="brand" aria-label="Página inicial da MATSUCODE">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-text">MATSUCODE</span>
+            </a>
+
+            <nav class="nav" aria-label="Navegação principal">
+                <a href="#work" class="nav-link" data-i18n="nav.work">Projetos</a>
+                <a href="#lab" class="nav-link" data-i18n="nav.lab">Todos os projetos</a>
+                <a href="#experience" class="nav-link" data-i18n="nav.experience">Experiência</a>
+                <a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a>
+            </nav>
+
+            <div class="topbar-actions">
+                <a class="language-switch language-switch--pt" href="/" lang="en" hreflang="en" aria-label="Mudar idioma para inglês" title="Inglês">
+                    <span class="language-switch-label" aria-hidden="true">PT-BR</span>
+                    <span class="language-switch-thumb" aria-hidden="true">
+                        <svg class="language-switch-flag" viewBox="0 0 30 20" focusable="false">
+                            <rect width="30" height="20" fill="#009739"/>
+                            <path d="M15 2 28 10 15 18 2 10Z" fill="#FFDF00"/>
+                            <circle cx="15" cy="10" r="4.5" fill="#002776"/>
+                            <path d="M11.4 8.8c2.2-1.1 5-1.1 7.2-.2" fill="none" stroke="#fff" stroke-width=".8"/>
+                        </svg>
+                    </span>
+                </a>
+                <div class="social-links">
+                    <a href="https://github.com/MatsuCode" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.94 3.19 9.13 7.61 10.61.56.1.76-.24.76-.53 0-.26-.01-1.12-.02-2.03-3.09.67-3.74-1.49-3.74-1.49-.5-1.28-1.22-1.62-1.22-1.62-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.97 1.67 2.55 1.19 3.17.91.1-.71.38-1.19.69-1.46-2.47-.28-5.07-1.24-5.07-5.52 0-1.22.44-2.22 1.16-3-.12-.29-.5-1.46.11-3.04 0 0 .95-.31 3.12 1.15.9-.25 1.87-.38 2.83-.38.96 0 1.93.13 2.83.38 2.17-1.47 3.12-1.15 3.12-1.15.61 1.58.23 2.75.11 3.04.72.78 1.16 1.78 1.16 3 0 4.29-2.6 5.24-5.08 5.51.39.34.74 1.02.74 2.07 0 1.49-.01 2.68-.01 3.04 0 .29.2.64.77.53C19.06 20.88 22.25 16.69 22.25 11.75 22.25 5.48 17.27.5 12 .5z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/bruno-ramon-980004276/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.6 4.09 5.5 2.98 5.5C1.87 5.5 0.98 4.6 0.98 3.5C0.98 2.4 1.87 1.5 2.98 1.5C4.09 1.5 4.98 2.4 4.98 3.5ZM0.98 8.98H4.98V24H0.98V8.98ZM8.98 8.98H12.68V11.06H12.75C13.37 9.8 15.03 8.98 16.94 8.98C21.18 8.98 22 11.68 22 15.42V24H17.02V16.5C17.02 14.66 16.99 12.3 14.45 12.3C11.88 12.3 11.52 14.32 11.52 16.36V24H6.54V8.98H8.98Z"/></svg>
+                    </a>
+                    <a href="mailto:bruno@matsucode.dev" class="icon-btn" aria-label="Enviar e-mail para Bruno">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    </a>
+                </div>
+
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Alternar menu de navegação">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação mobile" hidden>
+            <a href="#work" class="mobile-nav-link"><span>01</span> Projetos</a>
+            <a href="#lab" class="mobile-nav-link"><span>02</span> Todos os projetos</a>
+            <a href="#experience" class="mobile-nav-link"><span>03</span> Experiência</a>
+            <a href="#about" class="mobile-nav-link"><span>04</span> Sobre</a>
+            <a href="#contact" class="mobile-nav-link"><span>05</span> Contato</a>
+            <div class="mobile-nav-social">
+                <a href="https://github.com/MatsuCode" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/bruno-ramon-980004276/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:bruno@matsucode.dev">E-mail ↗</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- ======================== HERO ======================== -->
+        <section class="hero" id="top">
+            <div class="hero-backdrop" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-i18n="hero.status">Disponível para oportunidades em software, IA e desenvolvimento de jogos</span>
+                    </div>
+
+                    <h1 class="hero-title" data-i18n="hero.title">
+                        Criando software de qualidade, pipelines prontos para IA e experiências interativas.
+                    </h1>
+
+                    <p class="hero-lead" data-i18n="hero.lead">
+                        Sou <strong>Bruno Ramon</strong>, engenheiro de software brasileiro e estudante da UFRN. Transformo problemas complexos em ferramentas ágeis, sistemas para pesquisa em neurociência e jogos independentes.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <a href="#work" class="btn btn-primary" data-i18n="hero.ctaPrimary">
+                            <span>Ver projetos</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaSecondary">Entre em contato</a>
+                        <button type="button" class="btn-inline-copy" data-copy-email="bruno@matsucode.dev">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            <span>bruno@matsucode.dev</span>
+                        </button>
+                    </div>
+
+                    <dl class="hero-meta">
+                        <div>
+                            <dt>Localização</dt>
+                            <dd>Natal, BR · UTC-3</dd>
+                        </div>
+                        <div>
+                            <dt>Atuação atual</dt>
+                            <dd>Instituto do Cérebro</dd>
+                        </div>
+                        <div>
+                            <dt>Foco</dt>
+                            <dd>Python · Backend · IA</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Interactive Hero Showcase -->
+                <aside class="hero-showcase" aria-label="Prévia de projetos em destaque">
+                    <div class="showcase-card">
+                        <div class="showcase-chrome">
+                            <span class="showcase-label" id="showcase-index">DESTAQUE 01 / 03</span>
+                            <div class="showcase-tabs" role="tablist" aria-label="Selecionar projeto em destaque">
+                                <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-showcase="0">EEG</button>
+                                <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase="1">Webmizer</button>
+                                <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase="2">Jogos</button>
+                            </div>
+                        </div>
+
+                        <!-- Panel 0: EEG Research Pipeline -->
+                        <div class="showcase-panel active" data-panel="0" role="tabpanel">
+                            <div class="media-slot media-slot--telemetry" role="img" aria-label="Espaço reservado para prévia do mapa de calor de gameplay com EEG">
+                                <div class="telemetry-grid" aria-hidden="true">
+                                    <span class="heat heat-1"></span>
+                                    <span class="heat heat-2"></span>
+                                    <span class="heat heat-3"></span>
+                                    <svg class="wave-svg" viewBox="0 0 360 90" fill="none">
+                                        <path d="M0 55 C20 55, 28 20, 42 20 C56 20, 62 72, 78 72 C94 72, 102 36, 120 36 C138 36, 146 62, 165 52 C184 42, 194 14, 212 14 C230 14, 236 74, 254 74 C272 74, 282 32, 302 44 C322 56, 336 48, 360 46" stroke="#FF6B4A" stroke-width="2" stroke-linecap="round"/>
+                                        <path d="M0 64 C24 64, 34 46, 56 48 C78 50, 88 70, 118 60 C148 50, 162 28, 192 42 C222 56, 236 66, 268 46 C300 26, 326 60, 360 54" stroke="#6EE7B7" stroke-width="1.5" stroke-opacity="0.7" stroke-dasharray="4 4"/>
+                                    </svg>
+                                </div>
+                                <span class="slot-badge">Espaço reservado · Adicione a imagem do mapa de calor EEG</span>
+                            </div>
+                            <div class="showcase-body">
+                                <p class="showcase-kicker">Pesquisa · Unreal · Python</p>
+                                <h2>Telemetria de gameplay com EEG e mapas de calor espaciais</h2>
+                                <p>Otimização de sessões em tempo real na Unreal Engine e correlação do comportamento dos jogadores com registros de EEG de dezenas de participantes.</p>
+                                <a href="#work" class="showcase-link">Ver resumo do projeto →</a>
+                            </div>
+                        </div>
+
+                        <!-- Panel 1: Webmizer -->
+                        <div class="showcase-panel" data-panel="1" role="tabpanel" hidden>
+                            <div class="terminal-preview" aria-label="Prévia da CLI Webmizer">
+                                <div class="terminal-bar">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                    <span class="terminal-title">webmizer (zsh)</span>
+                                </div>
+                                <pre class="terminal-code"><code><span class="t-prompt">$</span> webmizer ./assets --recursive
+<span class="t-dim">analisando</span> 3 pastas, 42 arquivos de mídia...
+<span class="t-ok">✓</span> hero_image.png  <span class="t-arrow">→</span> .webp  <span class="t-accent">-89%</span>
+<span class="t-ok">✓</span> gameplay.mp4    <span class="t-arrow">→</span> .webm  <span class="t-accent">-74%</span>
+<span class="t-ok">✓</span> soundtrack.wav  <span class="t-arrow">→</span> .opus  <span class="t-accent">-82%</span>
+<span class="t-done">Concluído.</span> Arquivos prontos para a web.</code></pre>
+                            </div>
+                            <div class="showcase-body">
+                                <p class="showcase-kicker">Automação · Código aberto</p>
+                                <h2>Webmizer: conversor recursivo de mídia</h2>
+                                <p>Um comando para converter pastas e subpastas com imagens, vídeos e áudios para formatos modernos e otimizados para a web (<code>webp</code>, <code>webm</code>, <code>opus</code>).</p>
+                                <a href="https://github.com/MatsuCode/webmizer" target="_blank" rel="noopener noreferrer" class="showcase-link">Ver no GitHub ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Game Dev -->
+                        <div class="showcase-panel" data-panel="2" role="tabpanel" hidden>
+                            <div class="media-slot media-slot--photo">
+                                <img src="../img/projects/locks-n-leaps.png" alt="Banner de Locks 'n' Leaps artwork" width="1260" height="1000" class="cover-img">
+                            </div>
+                            <div class="showcase-body">
+                                <p class="showcase-kicker">Unity · C# · Laboratório de jogos</p>
+                                <h2>Locks 'n' Leaps e protótipos independentes</h2>
+                                <p>Jogos lançados e projetos de game jams com foco em movimentação responsiva, multiplayer local e desenvolvimento ágil de sistemas.</p>
+                                <a href="https://arkanus.itch.io/locksnleaps" target="_blank" rel="noopener noreferrer" class="showcase-link">Jogar no itch.io ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ======================== FEATURED WORK ======================== -->
+        <section class="section" id="work">
+            <div class="container">
+                <header class="section-header reveal">
+                    <p class="section-eyebrow">01 / Projetos selecionados</p>
+                    <h2 class="section-title">Projetos em destaque</h2>
+                    <p class="section-desc">Projetos de engenharia que combinam automação, pipelines de dados, otimização de desempenho e software interativo.</p>
+                </header>
+
+                <div class="featured-list">
+                    <!-- Featured 1: Webmizer -->
+                    <article class="featured-card reveal">
+                        <div class="featured-media">
+                            <div class="terminal-preview terminal-preview--large" aria-label="Prévia do fluxo de trabalho da CLI Webmizer">
+                                <div class="terminal-bar">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                    <span class="terminal-title">matsucode / webmizer</span>
+                                </div>
+                                <pre class="terminal-code"><code><span class="t-comment"># Converte fotos, vídeos e áudios recursivamente</span>
+<span class="t-prompt">$</span> webmizer ./portfolio/media
+
+<span class="t-dim">[image]</span> .png / .jpg  <span class="t-arrow">→</span>  <span class="t-ok">.webp</span>
+<span class="t-dim">[video]</span> .mp4 / .mov  <span class="t-arrow">→</span>  <span class="t-ok">.webm</span>
+<span class="t-dim">[audio]</span> .wav / .mp3  <span class="t-arrow">→</span>  <span class="t-ok">.opus</span>
+
+<span class="t-accent">↳ preserva a hierarquia de pastas e subpastas</span></code></pre>
+                            </div>
+                        </div>
+
+                        <div class="featured-content">
+                            <div class="card-topline">
+                                <span class="badge badge--accent">Código aberto</span>
+                                <span class="mono-meta">Automação · CLI</span>
+                            </div>
+                            <h3>Webmizer</h3>
+                            <p class="featured-summary">
+                                Um script leve de automação que percorre um diretório e suas subpastas, convertendo imagens, vídeos e áudios para formatos modernos e otimizados para a web (<code>webp</code>, <code>webm</code>, <code>opus</code>) de uma só vez.
+                            </p>
+                            <ul class="impact-list">
+                                <li><strong>Problema:</strong> Conversão manual e repetitiva de arquivos pesados antes de publicar projetos e portfólios na web.</li>
+                                <li><strong>Solução:</strong> Pipeline em lote e recursivo para fotos, vídeos e áudios, com configuração mínima.</li>
+                                <li><strong>Resultado:</strong> Arquivos mais leves e prontos para uso em produção.</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">Automação</span>
+                                <span class="tag">WebP</span>
+                                <span class="tag">WebM</span>
+                                <span class="tag">Opus</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="https://github.com/MatsuCode/webmizer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <span>Ver repositório</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Featured 2: EEG Research Pipeline -->
+                    <article class="featured-card featured-card--reverse reveal">
+                        <div class="featured-media">
+                            <div class="media-slot media-slot--telemetry media-slot--card" role="img" aria-label="Espaço reservado para captura de tela da telemetria EEG e do mapa de calor">
+                                <div class="telemetry-grid" aria-hidden="true">
+                                    <span class="heat heat-1"></span>
+                                    <span class="heat heat-2"></span>
+                                    <span class="heat heat-3"></span>
+                                    <svg class="wave-svg" viewBox="0 0 360 90" fill="none">
+                                        <path d="M0 55 C20 55, 28 20, 42 20 C56 20, 62 72, 78 72 C94 72, 102 36, 120 36 C138 36, 146 62, 165 52 C184 42, 194 14, 212 14 C230 14, 236 74, 254 74 C272 74, 282 32, 302 44 C322 56, 336 48, 360 46" stroke="#FF6B4A" stroke-width="2" stroke-linecap="round"/>
+                                        <path d="M0 64 C24 64, 34 46, 56 48 C78 50, 88 70, 118 60 C148 50, 162 28, 192 42 C222 56, 236 66, 268 46 C300 26, 326 60, 360 54" stroke="#6EE7B7" stroke-width="1.5" stroke-opacity="0.7" stroke-dasharray="4 4"/>
+                                    </svg>
+                                </div>
+                                <span class="slot-badge">Espaço reservado · img/projects/eeg-heatmap.webp (16:10)</span>
+                            </div>
+                        </div>
+
+                        <div class="featured-content">
+                            <div class="card-topline">
+                                <span class="badge badge--support">Pesquisa · Em andamento</span>
+                                <span class="mono-meta">Instituto do Cérebro</span>
+                            </div>
+                            <h3>Pipeline de telemetria EEG e Unreal</h3>
+                            <p class="featured-summary">
+                                Ferramentas de software para estudos de neurociência sobre sono, sonhos e comportamento de jogadores. Conectam dados de jogos na Unreal Engine em tempo real a registros de eletroencefalografia (EEG).
+                            </p>
+                            <ul class="impact-list">
+                                <li><strong>Telemetria:</strong> Registro estruturado de gameplay para correlacionar eventos com sessões de EEG de dezenas de participantes.</li>
+                                <li><strong>Otimização:</strong> Análise e redução do uso de recursos da Unreal Engine para experimentos presenciais mais estáveis.</li>
+                                <li><strong>Análise:</strong> Refatoração de um gerador de mapas de calor em Python para identificar rapidamente as regiões mais visitadas pelos jogadores.</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">Unreal Engine</span>
+                                <span class="tag">Telemetria</span>
+                                <span class="tag">Busca de caminhos com IA 3D</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="#experience" class="btn btn-ghost btn-sm">Ver trajetória completa →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Featured 3: Locks 'n' Leaps -->
+                    <article class="featured-card reveal">
+                        <div class="featured-media">
+                            <div class="media-slot media-slot--photo media-slot--card">
+                                <img src="../img/projects/locks-n-leaps.png" alt="Capa de Locks 'n' Leaps com título pixelado e um baú com uma cobra segurando uma chave" width="1260" height="1000" loading="lazy" class="cover-img">
+                            </div>
+                        </div>
+
+                        <div class="featured-content">
+                            <div class="card-topline">
+                                <span class="badge">Jogo lançado</span>
+                                <span class="mono-meta">Arkanus · Unity</span>
+                            </div>
+                            <h3>Locks 'n' Leaps</h3>
+                            <p class="featured-summary">
+                                Jogo de plataforma 2D feito em Unity e C#, com foco em movimentação responsiva, controles precisos e estética retrô.
+                            </p>
+                            <ul class="impact-list">
+                                <li><strong>Engenharia:</strong> Ajustes no controlador de personagem baseado em física e em mecânicas modulares de plataforma e quebra-cabeças.</li>
+                                <li><strong>Acabamento:</strong> Foco em respostas imediatas, precisão nos saltos e leitura clara das fases.</li>
+                            </ul>
+                            <div class="tag-row">
+                                <span class="tag">C#</span>
+                                <span class="tag">Unity</span>
+                                <span class="tag">Plataforma 2D</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="https://arkanus.itch.io/locksnleaps" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <span>Jogar no itch.io</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== ALL BUILDS ======================== -->
+        <section class="section section--subtle" id="lab">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div>
+                        <p class="section-eyebrow">02 / Todos os projetos</p>
+                        <h2 class="section-title">Todos os projetos</h2>
+                        <p class="section-desc">Projetos em destaque, ferramentas de linha de comando, sistemas de pesquisa e jogos reunidos em um só lugar.</p>
+                    </div>
+
+                    <div class="filter-group" role="tablist" aria-label="Filtrar projetos por categoria">
+                        <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Todos</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="research">Pesquisa</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Ferramentas</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="games">Jogos</button>
+                    </div>
+                </div>
+
+                <div class="lab-grid" id="lab-grid">
+                    <!-- Webmizer (Featured included) -->
+                    <a href="https://github.com/MatsuCode/webmizer" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="tools">
+                        <div class="lab-thumb lab-thumb--cli" aria-hidden="true">
+                            <span class="lab-thumb-icon">*.webp</span>
+                            <span class="lab-thumb-hint">CLI · Em destaque</span>
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>Webmizer</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Script de automação recursiva que converte fotos, vídeos e áudios de pastas e subpastas para formatos otimizados para a web (webp, webm, opus).</p>
+                            <div class="tag-row">
+                                <span class="tag">Automação</span>
+                                <span class="tag">CLI</span>
+                                <span class="tag">Código aberto</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- EEG x Unreal (Featured included) -->
+                    <a href="#experience" class="lab-card reveal" data-category="research">
+                        <div class="lab-thumb media-slot--telemetry" aria-hidden="true">
+                            <svg class="wave-svg wave-svg--thumb" viewBox="0 0 360 90" fill="none">
+                                <path d="M0 55 C20 55, 28 20, 42 20 C56 20, 62 72, 78 72 C94 72, 102 36, 120 36 C138 36, 146 62, 165 52 C184 42, 194 14, 212 14 C230 14, 236 74, 254 74 C272 74, 282 32, 302 44 C322 56, 336 48, 360 46" stroke="#FF6B4A" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M0 64 C24 64, 34 46, 56 48 C78 50, 88 70, 118 60 C148 50, 162 28, 192 42 C222 56, 236 66, 268 46 C300 26, 326 60, 360 54" stroke="#6EE7B7" stroke-width="1.8" stroke-opacity="0.75" stroke-dasharray="4 4"/>
+                            </svg>
+                            <span class="lab-thumb-hint">Pesquisa · Em destaque</span>
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>EEG &amp; Unreal Pipeline</h3>
+                                <span class="arrow-ext" aria-hidden="true">↓</span>
+                            </div>
+                            <p>Registro de telemetria, otimização na Unreal Engine e mapas de calor espaciais em Python para pesquisas de neurociência com EEG na UFRN.</p>
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">Unreal</span>
+                                <span class="tag">EEG</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Locks 'n' Leaps (Featured included, real itch.io banner) -->
+                    <a href="https://arkanus.itch.io/locksnleaps" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="games">
+                        <div class="lab-thumb lab-thumb--photo">
+                            <img src="../img/projects/locks-n-leaps.png" alt="Banner de Locks 'n' Leaps" width="1260" height="1000" loading="lazy" class="cover-img">
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>Locks 'n' Leaps</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Jogo de plataforma 2D com movimentação fluida, quebra-cabeças de chaves e portas e visual retrô.</p>
+                            <div class="tag-row">
+                                <span class="tag">C#</span>
+                                <span class="tag">Unity</span>
+                                <span class="tag">Em destaque</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- EatList -->
+                    <a href="https://github.com/MatsuCode/EatList" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="tools">
+                        <div class="lab-thumb lab-thumb--cli" aria-hidden="true">
+                            <span class="lab-thumb-icon">$_</span>
+                            <span class="lab-thumb-hint">CLI · imagem eatlist.webp</span>
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>EatList</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Ferramenta CLI de código aberto que ajuda equipes a organizar listas de entrega para pedidos com muitos itens e pessoas.</p>
+                            <div class="tag-row">
+                                <span class="tag">C#</span>
+                                <span class="tag">.NET</span>
+                                <span class="tag">CLI</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Claws of the Past (real itch.io banner) -->
+                    <a href="https://arkanus.itch.io/claws-of-the-past" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="games">
+                        <div class="lab-thumb lab-thumb--photo">
+                            <img src="../img/projects/claws-of-the-past.png" alt="Banner de Claws of the Past" width="630" height="500" loading="lazy" class="cover-img cover-img--claws">
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>Claws of the Past</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Jogo curto de terror e sobrevivência em 3D sobre escapar de dinossauros, desenvolvido do início ao fim em uma game jam de três dias.</p>
+                            <div class="tag-row">
+                                <span class="tag">Unity</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">Game jam 3D</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Ballageddon (real itch.io banner) -->
+                    <a href="https://matsucode.itch.io/ballageddon" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="games">
+                        <div class="lab-thumb lab-thumb--photo">
+                            <img src="../img/projects/ballageddon.png" alt="Banner de Ballageddon" width="1920" height="1080" loading="lazy" class="cover-img">
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>Ballageddon</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Jogo de tiro com visão superior em que esferas coloridas enfrentam hordas usando habilidades únicas e armas rotativas.</p>
+                            <div class="tag-row">
+                                <span class="tag">JS/TS</span>
+                                <span class="tag">p5.js</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Asteroids++ (real GX.games banner) -->
+                    <a href="https://gx.games/pt-br/games/3aejru/asteroids-plus-remake/" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="games">
+                        <div class="lab-thumb lab-thumb--photo">
+                            <img src="../img/projects/asteroids.webp" alt="Banner de Asteroids++ Remake" width="1280" height="720" loading="lazy" class="cover-img">
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>Asteroids++</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Jogo de tiro arcade espacial inspirado em Asteroids, com desafios progressivos e suporte a multiplayer local.</p>
+                            <div class="tag-row">
+                                <span class="tag">GML</span>
+                                <span class="tag">GameMaker 2</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- ECO Rush (real GX.games banner) -->
+                    <a href="https://gx.games/pt-br/games/43rnyo/eco-rush/" target="_blank" rel="noopener noreferrer" class="lab-card reveal" data-category="games">
+                        <div class="lab-thumb lab-thumb--photo">
+                            <img src="../img/projects/eco-rush.webp" alt="Banner de ECO Rush" width="1280" height="720" loading="lazy" class="cover-img">
+                        </div>
+                        <div class="lab-body">
+                            <div class="lab-head">
+                                <h3>ECO Rush</h3>
+                                <span class="arrow-ext" aria-hidden="true">↗</span>
+                            </div>
+                            <p>Jogo point-and-click dinâmico que ensina decisões financeiras de forma caótica e divertida.</p>
+                            <div class="tag-row">
+                                <span class="tag">GML</span>
+                                <span class="tag">GameMaker 2</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== EXPERIENCE ======================== -->
+        <section class="section" id="experience">
+            <div class="container">
+                <header class="section-header reveal">
+                    <p class="section-eyebrow">03 / Experiência</p>
+                    <h2 class="section-title">Onde construí</h2>
+                    <p class="section-desc">Laboratórios de pesquisa, estúdios de jogos e sistemas em produção onde desempenho e usabilidade são essenciais.</p>
+                </header>
+
+                <ol class="timeline">
+                    <li class="timeline-item timeline-item--current reveal">
+                        <div class="timeline-date">
+                            <span>Jan. de 2026 até o momento</span>
+                            <span class="badge badge--support badge--xs">Atual</span>
+                        </div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-head">
+                                <h3>Bolsista de inovação tecnológica</h3>
+                                <p class="timeline-org">Instituto do Cérebro · UFRN</p>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Criação de um pipeline de telemetria em planilhas para organizar dados de gameplay e correlacioná-los com registros de EEG de dezenas de participantes.</li>
+                                <li>Análise e otimização de um jogo na Unreal Engine para reduzir o uso desnecessário de recursos e estabilizar o desempenho durante sessões de pesquisa.</li>
+                                <li>Atualização e otimização de um sistema de mapas de calor em Python para identificar as áreas mais visitadas pelos jogadores.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="timeline-item timeline-item--current reveal">
+                        <div class="timeline-date">
+                            <span>Jun. de 2023 até o momento</span>
+                            <span class="badge badge--support badge--xs">Atual</span>
+                        </div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-head">
+                                <h3>Generalista e desenvolvedor em startup</h3>
+                                <p class="timeline-org">Arkanus Studios</p>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Lançamento de atualizações beta e melhorias de manutenção para a plataforma de mesa virtual (VTT) Mini Kraken.</li>
+                                <li>Contribuição em projetos web para clientes, com experiência prática em frontend e entrega de produtos.</li>
+                                <li>Pesquisa e prospecção de clientes em potencial alinhados aos serviços de engenharia e jogos do estúdio.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="timeline-item reveal">
+                        <div class="timeline-date">
+                            <span>Dez. de 2023 a set. de 2025</span>
+                        </div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-head">
+                                <h3>Bolsista de iniciação científica</h3>
+                                <p class="timeline-org">Instituto do Cérebro · UFRN</p>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Desenvolvimento de um jogo na Unreal Engine para pesquisas de neurociência sobre sono e sonhos com EEG.</li>
+                                <li>Implementação de mecânicas de busca de caminhos com IA 3D para personagens do jogo.</li>
+                                <li>Aumento da imersão com design de som e efeitos visuais de pós-processamento.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ======================== ABOUT & STACK ======================== -->
+        <section class="section section--subtle" id="about">
+            <div class="container">
+                <header class="section-header reveal">
+                    <p class="section-eyebrow">04 / Sobre</p>
+                    <h2 class="section-title">O engenheiro por trás do laboratório</h2>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-copy reveal">
+                        <p>
+                            Estudo Ciência e Tecnologia na <strong>Universidade Federal do Rio Grande do Norte (UFRN)</strong>, direcionando minha atuação para <strong>engenharia de IA, sistemas inteligentes aplicados e arquitetura de software</strong>. Gosto de criar fluxos de trabalho práticos com IA, pipelines de dados confiáveis e ferramentas de automação que simplificam projetos reais.
+                        </p>
+                        <p>
+                            No <strong>Instituto do Cérebro</strong>, conecto ambientes 3D interativos à pesquisa científica. Da otimização de experimentos na Unreal Engine à estruturação de conjuntos de dados de telemetria EEG e ferramentas de análise em Python, meu trabalho une engenharia de software, dados preparados para IA e comportamento humano.
+                        </p>
+                        <p>
+                            Foi no desenvolvimento de jogos que começou minha mentalidade de engenharia, e ele continua aprimorando como penso sobre latência, memória e arquitetura de sistemas. Fora do editor, toco guitarra, exploro jogos independentes, crio conteúdo online e pratico artes marciais.
+                        </p>
+
+                        <div class="stack-groups">
+                            <div class="stack-group">
+                                <h3 class="stack-label">IA, dados e automação</h3>
+                                <ul class="stack-list">
+                                    <li>Python</li>
+                                    <li>IA / ML aplicada</li>
+                                    <li>Pipelines de dados</li>
+                                    <li>Telemetria e mapas de calor</li>
+                                    <li>Automação CLI</li>
+                                </ul>
+                            </div>
+                            <div class="stack-group">
+                                <h3 class="stack-label">Software e sistemas</h3>
+                                <ul class="stack-list">
+                                    <li>C# / .NET</li>
+                                    <li>Python / FastAPI</li>
+                                    <li>JS/TS</li>
+                                    <li>Linux</li>
+                                </ul>
+                            </div>
+                            <div class="stack-group">
+                                <h3 class="stack-label">Engines e interatividade</h3>
+                                <ul class="stack-list">
+                                    <li>Unreal Engine</li>
+                                    <li>Unity</li>
+                                    <li>GameMaker (GML)</li>
+                                    <li>p5.js</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure class="about-photo-card reveal">
+                        <div class="photo-frame">
+                            <img src="../img/photo.webp" alt="Bruno Ramon sentado à mesa com seu laptop" width="1200" height="1600" loading="lazy">
+                        </div>
+                        <figcaption class="photo-caption">
+                            <span class="mono-meta">Bruno Ramon</span>
+                            <span class="mono-meta">UFRN · Natal, Brasil</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CONTACT ======================== -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <p class="section-eyebrow">05 / Contato</p>
+                        <h2 class="contact-title">Vamos criar algo incrível.</h2>
+                        <p class="contact-desc">
+                            Está contratando para engenharia de software, ferramentas de IA e dados ou sistemas interativos? Quer conversar sobre código e jogos? Minha caixa de entrada está aberta.
+                        </p>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="mailto:bruno@matsucode.dev" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                            <span>Enviar e-mail</span>
+                        </a>
+                        <button type="button" class="btn btn-ghost" data-copy-email="bruno@matsucode.dev">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            <span>Copiar endereço</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-links">
+                        <a href="https://github.com/MatsuCode" target="_blank" rel="noopener noreferrer">github.com/MatsuCode ↗</a>
+                        <a href="https://www.linkedin.com/in/bruno-ramon-980004276/" target="_blank" rel="noopener noreferrer">linkedin.com/in/bruno-ramon ↗</a>
+                        <span class="mono-meta">bruno@matsucode.dev</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Bruno Ramon · MATSUCODE</p>
+            <p class="mono-meta">Feito com HTML, CSS e JavaScript puros. Sem excessos.</p>
+        </div>
+    </footer>
+
+    <!-- Toast notification for copy feedback -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

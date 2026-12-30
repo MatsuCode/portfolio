@@ -226,6 +226,61 @@ code {
     gap: 10px;
 }
 
+.language-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    width: 76px;
+    height: 36px;
+    padding: 2px 3px;
+    border: 1px solid var(--support);
+    border-radius: 999px;
+    color: var(--support);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.language-switch--en .language-switch-thumb {
+    order: -1;
+}
+
+.language-switch--pt {
+    border-color: var(--support);
+    background: var(--support);
+    color: var(--bg);
+}
+
+.language-switch:hover {
+    background: var(--surface-elevated);
+    transform: translateY(-1px);
+}
+
+.language-switch--pt:hover {
+    background: var(--support);
+}
+
+.language-switch-thumb {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--text);
+}
+
+.language-switch-flag {
+    display: block;
+    width: 20px;
+    height: 14px;
+    border-radius: 2px;
+}
+
 .social-links {
     display: flex;
     align-items: center;

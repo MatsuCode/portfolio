@@ -2,6 +2,7 @@
 // Ready to receive a PT/EN i18n dictionary mapping onto [data-i18n] attributes.
 
 document.addEventListener('DOMContentLoaded', () => {
+    const isPortuguese = document.documentElement.lang === 'pt-BR';
     const topbar = document.getElementById('topbar');
     const menuToggle = document.getElementById('menu-toggle');
     const mobileNav = document.getElementById('mobile-nav');
@@ -62,7 +63,8 @@ document.addEventListener('DOMContentLoaded', () => {
             if (showcaseIndex) {
                 const displayNumber = String(Number(target) + 1).padStart(2, '0');
                 const displayTotal = String(totalShowcase).padStart(2, '0');
-                showcaseIndex.textContent = `HIGHLIGHT ${displayNumber} / ${displayTotal}`;
+                const highlightLabel = isPortuguese ? 'DESTAQUE' : 'HIGHLIGHT';
+                showcaseIndex.textContent = `${highlightLabel} ${displayNumber} / ${displayTotal}`;
             }
         });
     });
@@ -103,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const email = button.dataset.copyEmail;
             try {
                 await navigator.clipboard.writeText(email);
-                showToast(`Copied ${email}`);
+                showToast(`${isPortuguese ? 'Copiado' : 'Copied'} ${email}`);
             } catch {
                 // Fallback for restricted clipboard contexts
                 const textarea = document.createElement('textarea');
@@ -114,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 textarea.select();
                 document.execCommand('copy');
                 document.body.removeChild(textarea);
-                showToast(`Copied ${email}`);
+                showToast(`${isPortuguese ? 'Copiado' : 'Copied'} ${email}`);
             }
         });
     });
